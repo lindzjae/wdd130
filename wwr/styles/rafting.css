@@ -224,11 +224,6 @@ button[type="submit"] {
     border: 1px solid var(--primary-color);
 }
 
-.employee-gallery img {
-    height: 200px;
-    object-fit: cover;
-}
-
 .adventure-gallery,
 .employee-gallery {
     display: flex;
