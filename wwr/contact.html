@@ -38,24 +38,28 @@
         <div class="map-form">
             <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d51856.98923787533!2d-118.45184613523857!3d35.675479590557636!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1795914920509!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Google Map showing River Riot Adventures location."></iframe>
             <form>
-                <p>
+                <p class="form-field">
                     <label for="name">Name</label>
                     <input type="text" id="name" name="name" required>
                 </p>
-                <p>
+                <p class="form-field">
                     <label for="useremail">Email</label>
                     <input type="email" id="useremail" name="useremail" required>
                 </p>
                 <fieldset>
                     <legend>Message Purpose</legend>
-                    <input type="radio" id="general" name="purpose" value="general">
-                    <label for="general">General Inquiry</label>
-
-                    <input type="radio" id="reservation" name="purpose" value="reservation">
-                    <label for="reservation">Reservation Question</label>
-
-                    <input type="radio" id="suggestion" name="purpose" value="suggestion">
-                    <label for="suggestion">Website Suggestion</label>
+                    <p>
+                        <input type="radio" id="general" name="purpose" value="general">
+                        <label for="general">General Inquiry</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        <label for="reservation">Reservation Question</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </p>
                 </fieldset>
 
                 <p>
