@@ -81,7 +81,7 @@ article {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -151,13 +151,6 @@ p {
     color: rgb(10, 10, 10);
 }
 
-.adventure-gallery {
-    display: flex;
-    margin-top: 16px;
-    justify-content: space-around;
-    gap: 8px;
-}
-
 .adventure-gallery img {
     width: 100%;
     height: 120px;
@@ -176,5 +169,69 @@ footer {
 
 .socialmedia {
     display: flex;
+    gap: 8px;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+.contact-info address {
+    font-style: normal;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.map-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px;
+}
+
+.map-form iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+}
+
+form p {
+    margin: 8px 0;
+    padding: 0;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 6px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.employees {
+    background-color: var(--accent2-color);
+    border: 1px solid var(--primary-color);
+}
+
+.employee-gallery img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.adventure-gallery,
+.employee-gallery {
+    display: flex;
+    margin-top: 16px;
+    justify-content: space-around;
     gap: 8px;
 }
